@@ -1,0 +1,44 @@
+### OS-specific ###
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+### Go ###
+bin/
+vendor/
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go coverage
+*.coverprofile
+coverage.out
+
+### Logs & runtime files ###
+*.log
+*.pid
+*.seed
+*.tmp
+*.swp
+
+### IDE / Editor ###
+.idea/
+.vscode/
+*.code-workspace
+
+### Dependency / environment ###
+env/
+.env
+.env.*
+
+### Node / frontend (if present) ###
+node_modules/
+dist/
+build/
+
